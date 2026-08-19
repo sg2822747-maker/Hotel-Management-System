@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Hotel Management System</h1>
+
+        <h2>Add Guest</h2>
+
+        <input type="text" id="name" placeholder="Guest Name">
+        <input type="text" id="room" placeholder="Room Number">
+        <input type="text" id="phone" placeholder="Phone Number">
+
+        <button onclick="addGuest()">Add Guest</button>
+
+        <h2>Guest List</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Room</th>
+                    <th>Phone</th>
+                </tr>
+            </thead>
+            <tbody id="guestList"></tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
